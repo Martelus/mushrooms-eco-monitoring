@@ -1,0 +1,5 @@
+inat_test/
+inat_test_metadata.csv
+route_report.csv
+__pycache__/
+.ipynb_checkpoints/
