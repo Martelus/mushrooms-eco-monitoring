@@ -2,7 +2,7 @@
 
 Проектный практикум МИФИ, направление «Мониторинг экосистемы через IT-решения».
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1MG1LcMgHAxgHUcKsA2fv2E4zFE9KGKc1)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Martelus/mushrooms-eco-monitoring/blob/main/mushrooms_eco_monitoring.ipynb)
 
 ## Задача
 
